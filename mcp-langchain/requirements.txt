@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-groq 
+langchain-mcp-adapters
+mcp
+langchain_openai
+langchain_core

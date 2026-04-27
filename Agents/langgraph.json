@@ -1,0 +1,7 @@
+{
+    "dependencies":["."],
+    "graphs":{
+        "tool_agent":"./multi_ai_agent.ipynb:graph"
+    },
+    "env":"../.env"
+}
